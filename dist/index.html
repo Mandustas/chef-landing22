@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Доставка домашней еды от шеф-повара. Авторские рецепты, свежие продукты и забота о вашем времени."
+    />
+    <title>Шеф-повар Лебедев | Доставка домашней еды</title>
+    <link rel="icon" type="image/svg+xml" href="/chef-landing22/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/chef-landing22/assets/index-CQoz296G.js"></script>
+    <link rel="stylesheet" crossorigin href="/chef-landing22/assets/index-DFuyOle-.css">
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__title animate-on-scroll">
+          Готовка, которую полюбишь ты
+        </h1>
+        <p class="hero__subtitle animate-on-scroll">
+          Авторские рецепты, свежие продукты и забота о вашем времени
+        </p>
+        <a href="#menu" class="btn btn--primary animate-on-scroll"
+          >Смотреть меню</a
+        >
+      </div>
+      <div class="hero__scroll-indicator">
+        <span>Листайте вниз</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__image-wrapper animate-on-scroll">
+            <div class="about__image">
+              <img
+                src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&h=700&fit=crop&crop=center"
+                alt="Шеф-повар Лебедев"
+                loading="lazy"
+              />
+            </div>
+            <div class="about__experience-badge">
+              <span class="badge__number">12+</span>
+              <span class="badge__text">лет опыта</span>
+            </div>
+          </div>
+          <div class="about__content animate-on-scroll">
+            <h2 class="section-title">О шефе</h2>
+            <p class="about__text">
+              Приветствую! Меня зовут <strong>Александр Лебедев</strong>, и я
+              верю, что еда — это не просто утоление голода, а настоящий акт
+              заботы о близких.
+            </p>
+            <p class="about__text">
+              Моя философия проста: использовать только свежие, сезонные
+              продукты, готовить с душой и передавать через каждое блюдо тепло
+              домашнего очага. Я не стремлюсь к мишленовским звёздам — мне
+              важнее, чтобы вы чувствовали себя как дома, даже когда не
+              готовите сами.
+            </p>
+            <p class="about__text">
+              Меню постоянно обновляется: я экспериментирую, пробую новые
+              сочетания и делюсь своими находками в Telegram-канале. Там вы
+              всегда найдёте актуальные предложения и сможете первыми
+              попробовать новинки.
+            </p>
+            <div class="about__signature">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Ctext x='10' y='40' font-family='cursive' font-size='28' fill='%23c75b39'%3EАлександр Лебедев%3C/text%3E%3C/svg%3E"
+                alt="Подпись"
+                class="signature-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section (Telegram Integration) -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="menu__header animate-on-scroll">
+          <h2 class="section-title">Меню этой недели</h2>
+          <p class="menu__description">
+            Актуальные блюда из моего Telegram-канала
+          </p>
+        </div>
+
+        <div class="menu__loader" id="menuLoader">
+          <div class="spinner"></div>
+          <p>Загружаем свежие блюда...</p>
+        </div>
+
+        <div class="menu__grid" id="menuGrid">
+          <!-- Карточки будут добавлены через JavaScript -->
+        </div>
+
+        <div class="menu__fallback" id="menuFallback" style="display: none">
+          <div class="menu__grid">
+            <article class="card card--dish">
+              <div class="card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=350&fit=crop"
+                  alt="Боул с лососем"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card__content">
+                <h3 class="card__title">Боул с лососем и авокадо</h3>
+                <p class="card__description">
+                  Свежий лосось, рис с чёрным кунжутом, авокадо, эдамаме,
+                  огурец, соус понзу. Лёгкое и питательное блюдо для
+                  здорового обеда.
+                </p>
+                <div class="card__meta">
+                  <span class="card__price">890 ₽</span>
+                  <span class="card__weight">450 г</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card--dish">
+              <div class="card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&h=350&fit=crop"
+                  alt="Пицца Маргарита"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card__content">
+                <h3 class="card__title">Пицца Маргарита</h3>
+                <p class="card__description">
+                  Томатный соус сан-марцано, моцарелла буффало, свежий базилик,
+                  оливковое масло extra virgin. Классика в лучшем исполнении.
+                </p>
+                <div class="card__meta">
+                  <span class="card__price">750 ₽</span>
+                  <span class="card__weight">350 г</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card--dish">
+              <div class="card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&h=350&fit=crop"
+                  alt="Паста Карбонара"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card__content">
+                <h3 class="card__title">Паста Карбонара</h3>
+                <p class="card__description">
+                  Спагетти, гуанчиале, яичный желток, пармезан, чёрный перец.
+                  Аутентичный римский рецепт без сливок.
+                </p>
+                <div class="card__meta">
+                  <span class="card__price">690 ₽</span>
+                  <span class="card__weight">400 г</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu__cta animate-on-scroll">
+          <a
+            href="https://t.me/lebeCook"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--telegram"
+          >
+            <svg
+              class="telegram-icon"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.054 5.56-5.022c.242-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"
+              />
+            </svg>
+            Все новинки в Telegram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery & Contact Section -->
+    <section class="delivery" id="delivery">
+      <div class="container">
+        <div class="delivery__grid">
+          <div class="delivery__info animate-on-scroll">
+            <h2 class="section-title">Доставка и контакты</h2>
+
+            <div class="delivery__details">
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </div>
+                <div class="detail-content">
+                  <h4>Районы доставки</h4>
+                  <p>Центральный, Петроградский, Василеостровский</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                </div>
+                <div class="detail-content">
+                  <h4>Время доставки</h4>
+                  <p>Ежедневно с 11:00 до 22:00</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+                    />
+                  </svg>
+                </div>
+                <div class="detail-content">
+                  <h4>Минимальный заказ</h4>
+                  <p>от 1500 ₽</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-methods">
+              <h4>Связаться со мной</h4>
+              <div class="contact-links">
+                <a
+                  href="tel:+79991234567"
+                  class="contact-link"
+                  aria-label="Позвонить"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                    />
+                  </svg>
+                  +7 (999) 123-45-67
+                </a>
+                <a
+                  href="https://t.me/lebeCook"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                  aria-label="Telegram"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.054 5.56-5.022c.242-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"
+                    />
+                  </svg>
+                  @lebeCook
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper animate-on-scroll">
+            <form class="contact-form" id="contactForm">
+              <h3 class="form-title">Заказать или задать вопрос</h3>
+
+              <div class="form-group">
+                <label for="name" class="form-label">Ваше имя</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Как к вам обращаться"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">Телефон</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="+7 (___) ___-__-__"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Сообщение</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Что бы вы хотели заказать или узнать?"
+                  rows="4"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                Отправить
+              </button>
+
+              <p class="form-disclaimer">
+                Нажимая кнопку, вы соглашаетесь с
+                <a href="#privacy">политикой конфиденциальности</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="privacy">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__brand">
+            <h3>Шеф-повар Лебедев</h3>
+            <p>Домашняя еда с душой</p>
+          </div>
+
+          <div class="footer__links">
+            <a href="https://t.me/lebeCook" target="_blank" rel="noopener">
+              Telegram-канал
+            </a>
+            <a href="#privacy">Политика конфиденциальности</a>
+          </div>
+
+          <div class="footer__privacy">
+            <h4>Политика конфиденциальности</h4>
+            <p>
+              Мы не передаём ваши персональные данные третьим лицам.
+              Информация используется только для обработки заказов и связи с
+              вами.
+            </p>
+          </div>
+
+          <div class="footer__copyright">
+            <p>&copy; 2024 Шеф-повар Александр Лебедев. Все права защищены.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
